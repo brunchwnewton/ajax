@@ -1,0 +1,56 @@
+{%- comment -%}
+  The bar on every page. Its look is in css/frame.css. The archive (aethic-code) has a copy of this file; keep the two the
+  same but for the line that says where the page is.
+  R1503 (Opus 5.6, Dec 25 2026), at the author's direction (to make the site substantially more professional): the bar takes
+  the colors of the pages and the symbol of the site; the papers have a place of their own in it; the page you are on is
+  marked; the menu closes with Escape. Every entry it had is still here. Aethic Code is now called Code and archive, the
+  name that page gives itself, and FAQ is Questions. A narrow window folds entries into More in the order f1, f2, f3.
+  R1492 (Opus 5.6, Dec 24 2026), at the author's direction: the Miracleism guide, in the bar and in More.
+{%- endcomment -%}
+{%- assign here = page.url | prepend: "/ajax" | replace: "/index.html", "/" -%}
+<header class="topnav" id="topnav">
+  <div class="topnav-in">
+    <a class="topnav-brand" href="/"><img src="/img/mark.svg" width="25" height="25" alt="">aethus.org</a>
+    <nav class="topnav-links" aria-label="Main">
+      <a href="/start-here.html"{% if here == "/start-here.html" %} aria-current="page"{% endif %}>Start here</a>
+      <a class="f3" href="/aethic-reasoning-guide.html"{% if here == "/aethic-reasoning-guide.html" %} aria-current="page"{% endif %}>Aethic guide</a>
+      <a class="f2" href="/nexic-reasoning-guide.html"{% if here == "/nexic-reasoning-guide.html" %} aria-current="page"{% endif %}>Nexic guide</a>
+      <a class="f2" href="/miracleism-guide.html"{% if here == "/miracleism-guide.html" %} aria-current="page"{% endif %}>Miracleism guide</a>
+      <a href="/aethic-code/development/papers/"{% if here == "/aethic-code/development/papers/" %} aria-current="page"{% endif %}>Papers</a>
+      <a class="f1" href="/faq.html"{% if here == "/faq.html" %} aria-current="page"{% endif %}>Questions</a>
+      <a class="f1" href="/ajax/" aria-current="page">About Ajax</a>
+      <div class="topnav-more">
+        <button class="topnav-more-btn" type="button" aria-expanded="false" aria-controls="topnav-menu">More</button>
+        <div class="topnav-dropdown" id="topnav-menu">
+          <a class="fold f3" href="/aethic-reasoning-guide.html">Aethic guide</a>
+          <a class="fold f2" href="/nexic-reasoning-guide.html">Nexic guide</a>
+          <a class="fold f2" href="/miracleism-guide.html">Miracleism guide</a>
+          <a class="fold f1" href="/faq.html">Questions</a>
+          <a class="fold f1" href="/ajax/">About Ajax</a>
+          <a href="/aethic-full-argument.html">The full argument</a>
+          <a href="/aethic-reasoning-in-order.html">Six steps, in order</a>
+          <a href="/glossary.html">Glossary</a>
+          <a href="/principles_compendium.html">Compendium of principles</a>
+          <a href="/constraints_map.html">How it was derived</a>
+          <div class="sep"></div>
+          <a href="/aethic-code/">Code and archive</a>
+          <a href="/supporting/provenance.html">Provenance</a>
+          <a href="/supporting/aethic_genealogy.html">Genealogy</a>
+          <a href="https://philpeople.org/profiles/ajax-benander">Papers on PhilPeople</a>
+        </div>
+      </div>
+    </nav>
+  </div>
+</header>
+<script>
+(function(){
+  var bar=document.getElementById('topnav'), more=bar.querySelector('.topnav-more'), btn=more.querySelector('button'), was=-1;
+  function set(on){more.classList.toggle('open',on);btn.setAttribute('aria-expanded',on);}
+  btn.addEventListener('click',function(){set(!more.classList.contains('open'));});
+  document.addEventListener('click',function(e){if(!more.contains(e.target))set(false);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&more.classList.contains('open')){set(false);btn.focus();}});
+  // how far down this bar reaches, for a page's own bar below it (R1492)
+  function below(){var b=Math.max(0,bar.getBoundingClientRect().bottom);if(b!==was){was=b;document.documentElement.style.setProperty('--below-nav',b+'px');}}
+  below();['scroll','resize','load'].forEach(function(e){window.addEventListener(e,below,{passive:true});});
+})();
+</script>

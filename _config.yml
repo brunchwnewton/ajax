@@ -26,10 +26,13 @@ author:
   avatar           : "Ajax_Profile.jpg"
   name             : "Ajax Knightley Benander"
   pronouns         : "he/him"  
-  bio              : "Undergrad researcher with a passion for quantum foundations and our place in the universe at large."
+  # R1503 (Opus 5.6, Dec 25 2026), at the author's direction (his messages of Dec 25, 2026: edit whatever else on the site you feel needs it right now and how do we professional-ize the website substantially): 
+  # the line about him and his address brought up to date; the sample pages of the theme listed under exclude below, so that
+  # they are no longer published (blog posts of 2012 to 2199, two sample portfolios, two sample courses, and so on).
+  bio              : "Graduate student in physics at Brown University."
   location         : "Earth"
   uri              : # URL
-  email            : "akb9408@rit.edu" 
+  email            : "ajax_benander@brown.edu"
 
   # Academic websites
   academia         : # URL
@@ -166,6 +169,40 @@ include:
   - _pages
   - files
 exclude:
+  - _posts
+  - _drafts
+  - _portfolio
+  - _teaching
+  - _pages/archive-layout-with-content.md
+  - _pages/category-archive.html
+  - _pages/collection-archive.html
+  - _pages/cv-json.md
+  - _pages/markdown.md
+  - _pages/non-menu-page.md
+  - _pages/page-archive.html
+  - _pages/portfolio.html
+  - _pages/sitemap.md
+  - _pages/tag-archive.html
+  - _pages/talkmap.html
+  - _pages/teaching.html
+  - _pages/terms.md
+  - _pages/year-archive.html
+  - talkmap
+  - talkmap.py
+  - talkmap.ipynb
+  - talkmap_out.ipynb
+  - markdown_generator
+  - scripts
+  - docker-compose.yaml
+  - _config_docker.yml
+  - CONTRIBUTING.md
+  - files/bibtex1.bib
+  - files/paper1.pdf
+  - files/paper2.pdf
+  - files/paper3.pdf
+  - files/slides1.pdf
+  - files/slides2.pdf
+  - files/slides3.pdf
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
@@ -253,7 +290,7 @@ defaults:
       path: ""
       type: pages
     values:
-      layout: single
+      layout: frame
       author_profile: true
   # _teaching
   - scope:
@@ -269,7 +306,7 @@ defaults:
       path: ""
       type: publications
     values:
-      layout: single
+      layout: frame
       author_profile: true
       share: true
       comments: true
@@ -287,7 +324,7 @@ defaults:
       path: ""
       type: talks
     values:
-      layout: talk
+      layout: frame
       author_profile: true
       share: true
 

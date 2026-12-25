@@ -1,36 +1,8 @@
 ---
-layout: archive
+layout: null
 title: "Publications"
 permalink: /publications/
-author_profile: true
+sitemap: false
 ---
-
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
-
-{% include base_path %}
-
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
-
-
-
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Papers | aethus.org</title><meta name="robots" content="noindex"><link rel="canonical" href="https://aethus.org/short-papers/"><meta http-equiv="refresh" content="0; url=/short-papers/"><meta name="viewport" content="width=device-width, initial-scale=1"></head><body style="font:18px/1.5 Georgia,serif;background:#0B1220;color:#E9EDF5;padding:3rem 1.6rem"><!-- R1503 (Opus 5.6, Dec 25 2026), at the author's direction (his messages of Dec 25, 2026: "edit whatever else on the site you feel needs it right now" and "how do we professional-ize the website substantially"): this page listed three deposits of 2024 and 2025; the list that is kept up is the one it now leads to. --><p>The papers are on <a style="color:#80C3FF" href="/short-papers/">the page of the short papers</a>.</p></body></html>

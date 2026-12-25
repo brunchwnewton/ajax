@@ -1,38 +1,43 @@
 ---
-layout: archive
+layout: frame
 title: "CV"
+description: "The CV of Ajax Benander: education, research, preprints, teaching and awards."
 permalink: /cv/
-author_profile: true
 redirect_from:
   - /resume
 ---
+<!-- R1503 (Opus 5.6, Dec 25 2026), at the author's direction (his messages of Dec 25, 2026: "edit whatever else on the site you feel needs it right now" and "how do we professional-ize the website substantially"): the page has the look of the main site. Six preprints have the titles they are listed under on aethus.org now. The contact line has the address of his papers. Everything else is as it was. -->
+<style>
+.cv .when{font-family:var(--ui);font-size:.9rem;color:var(--gold);margin:1.7rem 0 .15rem;} .cv .when+p{margin-top:0;} .cv ul{margin-top:.2rem;} .cv h2{padding-top:1.4rem;border-top:1px solid var(--rule);}
+</style>
+<header class="mast">
+  <div class="wide">
+    <h1>Ajax Knightley Benander</h1>
+    <p class="standfirst">Graduate student in physics at Brown University, Providence, Rhode Island.</p>
+    <div class="meta"><a href="mailto:ajax_benander@brown.edu">ajax_benander@brown.edu</a><a href="https://aethus.org">aethus.org</a><a href="https://philpeople.org/profiles/ajax-benander/publications">PhilPeople</a><a href="https://orcid.org/0000-0002-7266-7301">ORCID</a><a href="https://www.linkedin.com/in/ajax-benander-5aaa65260/">LinkedIn</a></div>
+  </div>
+</header>
+<section><div class="wide text"><div class="prose cv" markdown="1">
 
-{% include base_path %}
+## Education
 
-**Ajax Knightley Benander**  
-[akbenander@gmail.com](mailto:akbenander@gmail.com) ∞ (508) 335-2868 ∞ Providence, RI / Massachusetts, USA  
-**LinkedIn:** [https://www.linkedin.com/in/ajax-benander-5aaa65260/](https://www.linkedin.com/in/ajax-benander-5aaa65260/)  
-**PhilPapers:** [https://philpeople.org/profiles/ajax-benander/publications](https://philpeople.org/profiles/ajax-benander/publications)  
-**ResearchGate:** [https://www.researchgate.net/profile/Ajax-Benander](https://www.researchgate.net/profile/Ajax-Benander)  
-**Website:** [https://aethus.org](https://aethus.org)
 
-## **EDUCATION**
+<p class="when">9/2026 to present</p>
 
----
-
-**9/2026 - present &emsp;&emsp;Brown University**  
+**Brown University**  
 *Providence, Rhode Island, USA*  
 Sc.M. in Physics  
 *Graduate Student, Department of Physics*
 
-**8/2022 - 5/2026 &emsp;&emsp;Rochester Institute of Technology (RIT)**  
+
+<p class="when">8/2022 to 5/2026</p>
+
+**Rochester Institute of Technology (RIT)**  
 *Rochester, New York, USA*  
 B.S. in Applied Mathematics, Minor in Philosophy, Immersion in Physics  
 *RIT Presidential Scholar; Accelerated Scholar; Dean's List*
 
-## **RESEARCH INTERESTS**
-
----
+## Research interests
 
 **Quantum Foundations:** Measurement theory, record-based formulations, Bell and Kochen-Specker constraints, EPR, delayed-choice experiments, the preferred-basis problem, Born statistics, decoherence, and competing interpretations of quantum mechanics.  
 
@@ -52,11 +57,12 @@ B.S. in Applied Mathematics, Minor in Philosophy, Immersion in Physics
 
 **Scientific Computing & Communication:** Python, Java, JavaScript, Monte Carlo methods, graph algorithms, interactive visualization, long-form technical exposition, and thought-experiment design.
 
-## **RESEARCH EXPERIENCE**
+## Research experience
 
----
 
-**5/2024 - 12/2024 &emsp;Independent Supervised Study: Advanced Theoretical Exposition**  
+<p class="when">5/2024 to 12/2024</p>
+
+**Independent Supervised Study: Advanced Theoretical Exposition**  
 ***Rochester Institute of Technology,*** *Rochester, NY*  
 **Advisor:** Dr. Ernest Fokoué (School of Mathematics & Statistics)
 
@@ -64,12 +70,18 @@ B.S. in Applied Mathematics, Minor in Philosophy, Immersion in Physics
 * Developed the “n-Aethus” formalism to represent information states through equivalence classes of distinguishing attributes and to expose the refinement structure used by the later algebraic formalization.  
 * Authored the first long-form public formalization of *Aethic Reasoning* (PhilArchive, 2024), establishing the base from which the current modular manuscript program was later extracted and revised.
 
-**7/2023 - 7/2023 &emsp;STEMFORALL Summer Research Program**  
+
+<p class="when">7/2023 to 7/2023</p>
+
+**STEMFORALL Summer Research Program**  
 ***University of Rochester,*** *Rochester, NY*  
 Selected as a student-researcher for this National Science Foundation (NSF) funded 2-week intensive cohort of undergraduate researchers.  
 ***Research Focus:*** Modeling Seizures Using Machine Learning.  
 
-**8/2022 - present &emsp;Independent Research: Aethic Reasoning**  
+
+<p class="when">8/2022 to present</p>
+
+**Independent Research: Aethic Reasoning**  
 ***Rochester Institute of Technology / Independent,*** *Rochester, NY and Providence, RI*
 
 * Developed Aethic Reasoning, a framework in which determinacy is indexed to observer-relative partial information states rather than treated as a monadic property of completed facts.  
@@ -77,7 +89,10 @@ Selected as a student-researcher for this National Science Foundation (NSF) fund
 * Formulated the two-quantifier pruning rule over a reflexive-transitive descendant relation, used to classify states by whether their continuations can avoid contradiction.  
 * Current work develops this base into a counterfactual semantics, an information-state algebra, and a finite path-kernel re-axiomatization of quantum measurement; completeness and the physical invalidity bridge remain open.
 
-**7/2018 - present &emsp;Independent Research: Nexic & Target-Conditioned Reasoning**  
+
+<p class="when">7/2018 to present</p>
+
+**Independent Research: Nexic & Target-Conditioned Reasoning**  
 ***Massachusetts / Providence, RI***
 
 * Originated the **Accordance Principle**, a Bayesian typicality constraint relating the prior improbability of realized attributes to their relevance under observer- or target-conditioned sampling.  
@@ -86,77 +101,103 @@ Selected as a student-researcher for this National Science Foundation (NSF) fund
 * Applied the framework to natural history and astrobiology, including conditional Rare Earth results, evolutionary bottlenecks, and prospective tests of coupled historical prerequisites.  
 * Extended the same Bayesian structure to future-targeted and survival-conditioned problems, yielding Targeted Accordance and a separate stochastic survivorship program.
 
-## **SELECTED PREPRINTS & MANUSCRIPTS**
-
----
+## Selected preprints and manuscripts
 
 Benander, Ajax. [*Aethic Reasoning: A Comprehensive Solution to the Quantum Measurement Problem.*](https://philpapers.org/rec/BENARA-5) Comprehensive treatment; first deposited 2024, current version 2026.  
 
 Benander, Ajax. [*Aethic Reasoning in Brief: From a Counterfactual Semantics to the Quantum Measurement Problem.*](https://philpapers.org/archive/BENARI-3.pdf) Overview preprint, 2026.  
 
-Benander, Ajax. [*Counterfactual Evaluation by Perturbation of Information States: Deleting the Ordering, Not Refining It.*](https://philpapers.org/archive/BENCEB-2.pdf) Preprint, 2026.  
+Benander, Ajax. [*Counterfactual Evaluation by Perturbation of Information States: Deleting the World-Similarity Ordering, Not Refining It.*](https://philpapers.org/archive/BENCEB-2.pdf) Preprint, 2026.  
 
-Benander, Ajax. [*Exclusivity as Achievement: Relocating Mutual Exclusion to the Interior, and the Logical Primitive That Falls Out.*](https://philpapers.org/archive/BENEAA-9.pdf) Preprint, 2026.  
+Benander, Ajax. [*Exclusivity as Achievement: Relocating Mutual Exclusion to the Interior, and the Composition Regime That Falls Out.*](https://philpapers.org/archive/BENEAA-9.pdf) Preprint, 2026.  
 
-Benander, Ajax. [*The Quantum-Classical Boundary as an Informational Classification: A Derivation from Three Consistency Postulates on Observer-Indexed Information States.*](https://philpapers.org/archive/BENTQB.pdf) Preprint, 2026.  
+Benander, Ajax. [*Quantum Mechanics from Records: Measurement Structure on a Finite Path-Kernel Domain.*](https://philpapers.org/archive/BENTQB.pdf) Preprint, 2026.  
 
 Benander, Ajax. [*Determinacy as a Two-Place Relation: The Category Mistake in Quantum Interpretation, and the Dissolution of the Paradox Set.*](https://philpapers.org/archive/BENTRO-72.pdf) Preprint, 2026.  
 
 Benander, Ajax. [*Newcomb's Problem Without a Fixed Past: A Decision Rule from Observer-Indexed Determinacy.*](https://philpapers.org/archive/BENNPW.pdf) Preprint, 2026.  
 
-Benander, Ajax. [*Causality Without the Classical Triad: Reichenbach's Principle as a Theorem, and the Bell Correlations as Its Regime Boundary.*](https://philpapers.org/archive/BENCWT-4.pdf) Preprint, 2026.  
+Benander, Ajax. [*Causality from Indexed Information States: Screening, Intervention, and the Bell Obstruction.*](https://philpapers.org/archive/BENCWT-4.pdf) Preprint, 2026.  
 
 Benander, Ajax. [*The Copernican Method Against the Copernican Principle: Anthropic Typicality over Partial Information States.*](https://philpapers.org/archive/BENTCM-7.pdf) Preprint, 2026.  
 
-Benander, Ajax. [*The Optimal Earth: A Paradigmatic Re-Rendition of Natural History from Coupled Improbability.*](https://philpapers.org/archive/BENTOE-4.pdf) Preprint, 2026.  
+Benander, Ajax. [*The Optimal Earth: Conditional Concentration of Observer-Weighted Natural Histories.*](https://philpapers.org/archive/BENTOE-4.pdf) Preprint, 2026.  
 
-Benander, Ajax. [*The Weight Algebra of Information States: A Two-Layer Commutative Semiring for Superposition and Pruning.*](https://philpapers.org/archive/BENTWA-5.pdf) Preprint, 2026.  
+Benander, Ajax. [*The Weight Algebra of Aethae: A Two-Layer Commutative Semiring for Superposition and Pruning.*](https://philpapers.org/archive/BENTWA-5.pdf) Preprint, 2026.  
 
 Benander, Ajax. [*Nexic Reasoning: Defining a Generalized Calculus Over Anthropic Parameters.*](https://philpapers.org/rec/BENNRD) Long-form preprint; first deposited 2024.  
 
-## **TEACHING EXPERIENCE**
-
----
+## Teaching experience
 
 **RIT SCHOOL OF MATHEMATICS & STATISTICS**
 
-**9/2025 - 12/2025 &emsp;Grader - Linear Algebra**  
+
+<p class="when">9/2025 to 12/2025</p>
+
+**Grader - Linear Algebra**  
 Grade student assignments weekly for Dr. Lucia Carichino.  
 
-**1/2025 - 5/2025 &emsp;Grader - Linear Systems and Differential Equations**  
+
+<p class="when">1/2025 to 5/2025</p>
+
+**Grader - Linear Systems and Differential Equations**  
 Grade student assignments weekly for Dr. Nate Barlow.  
 
-**9/2024 - 12/2024 &emsp;Grader - Calculus II**  
+
+<p class="when">9/2024 to 12/2024</p>
+
+**Grader - Calculus II**  
 Grade student assignments weekly for Dr. Nishant Malik.
 
-## **SELECTED HONORS & AWARDS**
+## Selected honors and awards
 
----
 
-**4/2025 &emsp;&emsp;&emsp;SMS Outstanding Grader Award**  
+<p class="when">4/2025</p>
+
+**SMS Outstanding Grader Award**  
 *Issued by RIT School of Mathematics and Statistics*  
 For recognition of outstanding performance.
 
-**4/2025 &emsp;&emsp;&emsp;SMS Bernoulli Award**  
+
+<p class="when">4/2025</p>
+
+**SMS Bernoulli Award**  
 *Issued by RIT School of Mathematics and Statistics*  
 For creativity and deep thinking in coursework.
 
-**3/2024 &emsp;&emsp;&emsp;Bronze Medal**  
+
+<p class="when">3/2024</p>
+
+**Bronze Medal**  
 *Issued by ASA DataFest 2024*  
 Participant in team Coding Cobras in the Category Best Use of External Data.
 
-**4/2022 - 5/2026 &emsp;RIT Presidential Scholar**  
+
+<p class="when">4/2022 to 5/2026</p>
+
+**RIT Presidential Scholar**  
 *Issued by Rochester Institute of Technology*  
 A merit-based scholarship for incoming freshmen recognizing academic performance, recommendation letters, and exam scores.
 
-**7/2022 &emsp;&emsp;&emsp;Discovery Museum Scholarship**  
+
+<p class="when">7/2022</p>
+
+**Discovery Museum Scholarship**  
 *Issued by the Discovery Museum, Acton, Massachusetts, USA*  
 Recipient of the first-ever Discovery Museum Scholarship recognizing high school students who embody the mission and values of the Museum.
 
-**7/2022 &emsp;&emsp;&emsp;AP Scholar with Distinction Award**  
+
+<p class="when">7/2022</p>
+
+**AP Scholar with Distinction Award**  
 *Issued by the College Board*  
 AP results included 5s in Physics C: Mechanics, Physics C: Electricity and Magnetism, Calculus BC, the Calculus AB subscore, and AP Computer Science; 4 in AP Biology.
 
-**5/2022 &emsp;&emsp;&emsp;Kia Kaha Award for Outstanding Character**  
+
+<p class="when">5/2022</p>
+
+**Kia Kaha Award for Outstanding Character**  
 *Issued by Advanced Math and Science Academy Charter School*  
 Presented annually to a senior student who demonstrates character, resilience, determination, and true grit.
+
+</div></div></section>

@@ -1,16 +1,14 @@
 ---
-layout: archive
-title: "Talks and presentations"
+layout: frame
+title: "Talks"
+description: "Talks by Ajax Benander, in front of an audience and on video."
 permalink: /talks/
-author_profile: true
 ---
-
-{% if site.talkmap_link == true %}
-
-<p style="text-decoration:underline;"><a href="/talkmap.html">See a map of all the places I've given a talk!</a></p>
-
-{% endif %}
-
-{% for post in site.talks reversed %}
-  {% include archive-single-talk.html %}
-{% endfor %}
+<!-- R1503 (Opus 5.6, Dec 25 2026), at the author's direction (his messages of Dec 25, 2026: "edit whatever else on the site you feel needs it right now" and "how do we professional-ize the website substantially"): the page has the look of the main site, and the three talks on video stand beside the one at RIT. -->
+<header class="mast"><div class="wide"><h1>Talks</h1><p class="standfirst">In front of an audience, and on video. The rest of the videos are on <a class="link" href="https://www.youtube.com/@BrunchWithNewton">YouTube</a>.</p></div></header>
+<section><div class="wide text"><div class="papers">
+{% for post in site.talks reversed %}<a class="paper" href="/ajax{{ post.url }}"><div class="pt">{{ post.title }}</div><div class="pm">{{ post.date | date: "%B %-d, %Y" }}, {{ post.venue }}</div></a>
+{% endfor %}<a class="paper" href="https://www.youtube.com/watch?v=rxsPpyi7QHY"><div class="pt">Here&rsquo;s How You Solve Quantum Physics</div><div class="pm">November 12, 2023, on video. A brief walk through the whole Aethic framework.</div></a>
+<a class="paper" href="https://www.youtube.com/watch?v=_XDr8mNfGRk"><div class="pt">Did I Just Solve the Measurement Problem?</div><div class="pm">October 19, 2023, on video. The first public presentation of Aethic reasoning.</div></a>
+<a class="paper" href="https://www.youtube.com/watch?v=pX_1WrcWi04"><div class="pt">Does the Aethus Solve the Fermi Paradox?</div><div class="pm">October 19, 2023, on video. The companion talk on Nexic reasoning.</div></a>
+</div></div></section>
