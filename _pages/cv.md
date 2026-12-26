@@ -6,6 +6,7 @@ permalink: /cv/
 redirect_from:
   - /resume
 ---
+<!-- R1507 (Opus 5.6, Dec 25 2026), at the author's direction (his message of Dec 25, 2026, sent by 11:17 PM ET: "Ok please check out the site now. How does it look for all the papers with their new names and all?"): three preprints have their present titles, and their links open the PDFs on aethus.org until the PhilPapers records have the titles too. Was: Counterfactual Evaluation by Perturbation of Information States; Quantum Mechanics from Records; Determinacy as a Two-Place Relation. -->
 <!-- R1506 (Opus 5.6, Dec 25 2026), at the author's direction (his message of Dec 25, 2026: "Right, please even fix this now"): the paper on exclusion has its new title, and its link opens the PDF on aethus.org until the PhilPapers record has the new title too. Was: Exclusivity as Achievement: Relocating Mutual Exclusion to the Interior, and the Composition Regime That Falls Out. -->
 <!-- R1503 (Opus 5.6, Dec 25 2026), at the author's direction (his messages of Dec 25, 2026: "edit whatever else on the site you feel needs it right now" and "how do we professional-ize the website substantially"): the page has the look of the main site. Six preprints have the titles they are listed under on aethus.org now. The contact line has the address of his papers. Everything else is as it was. -->
 <style>
@@ -108,13 +109,13 @@ Benander, Ajax. [*Aethic Reasoning: A Comprehensive Solution to the Quantum Meas
 
 Benander, Ajax. [*Aethic Reasoning in Brief: From a Counterfactual Semantics to the Quantum Measurement Problem.*](https://philpapers.org/archive/BENARI-3.pdf) Overview preprint, 2026.  
 
-Benander, Ajax. [*Counterfactual Evaluation by Perturbation of Information States: Deleting the World-Similarity Ordering, Not Refining It.*](https://philpapers.org/archive/BENCEB-2.pdf) Preprint, 2026.  
+Benander, Ajax. [*Counterfactual Evaluation by Reopening Information States.*](https://aethus.org/aethic-code/development/papers/modal_revised.pdf) Preprint, 2026.  
 
 Benander, Ajax. [*Why Alternatives Exclude Each Other.*](https://aethus.org/aethic-code/development/papers/union_principle.pdf) Preprint, 2026.  
 
-Benander, Ajax. [*Quantum Mechanics from Records: Measurement Structure on a Finite Path-Kernel Domain.*](https://philpapers.org/archive/BENTQB.pdf) Preprint, 2026.  
+Benander, Ajax. [*Record Partitions and Quantum Representation on Finite Path Domains.*](https://aethus.org/aethic-code/development/papers/quant.pdf) Preprint, 2026.  
 
-Benander, Ajax. [*Determinacy as a Two-Place Relation: The Category Mistake in Quantum Interpretation, and the Dissolution of the Paradox Set.*](https://philpapers.org/archive/BENTRO-72.pdf) Preprint, 2026.  
+Benander, Ajax. [*Determinacy Relative to Information States.*](https://aethus.org/aethic-code/development/papers/realist.pdf) Preprint, 2026.  
 
 Benander, Ajax. [*Newcomb's Problem Without a Fixed Past: A Decision Rule from Observer-Indexed Determinacy.*](https://philpapers.org/archive/BENNPW.pdf) Preprint, 2026.  
 
