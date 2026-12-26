@@ -6,6 +6,7 @@ permalink: /cv/
 redirect_from:
   - /resume
 ---
+<!-- R1506 (Opus 5.6, Dec 25 2026), at the author's direction (his message of Dec 25, 2026: "Right, please even fix this now"): the paper on exclusion has its new title, and its link opens the PDF on aethus.org until the PhilPapers record has the new title too. Was: Exclusivity as Achievement: Relocating Mutual Exclusion to the Interior, and the Composition Regime That Falls Out. -->
 <!-- R1503 (Opus 5.6, Dec 25 2026), at the author's direction (his messages of Dec 25, 2026: "edit whatever else on the site you feel needs it right now" and "how do we professional-ize the website substantially"): the page has the look of the main site. Six preprints have the titles they are listed under on aethus.org now. The contact line has the address of his papers. Everything else is as it was. -->
 <style>
 .cv .when{font-family:var(--ui);font-size:.9rem;color:var(--gold);margin:1.7rem 0 .15rem;} .cv .when+p{margin-top:0;} .cv ul{margin-top:.2rem;} .cv h2{padding-top:1.4rem;border-top:1px solid var(--rule);}
@@ -109,7 +110,7 @@ Benander, Ajax. [*Aethic Reasoning in Brief: From a Counterfactual Semantics to 
 
 Benander, Ajax. [*Counterfactual Evaluation by Perturbation of Information States: Deleting the World-Similarity Ordering, Not Refining It.*](https://philpapers.org/archive/BENCEB-2.pdf) Preprint, 2026.  
 
-Benander, Ajax. [*Exclusivity as Achievement: Relocating Mutual Exclusion to the Interior, and the Composition Regime That Falls Out.*](https://philpapers.org/archive/BENEAA-9.pdf) Preprint, 2026.  
+Benander, Ajax. [*Why Alternatives Exclude Each Other.*](https://aethus.org/aethic-code/development/papers/union_principle.pdf) Preprint, 2026.  
 
 Benander, Ajax. [*Quantum Mechanics from Records: Measurement Structure on a Finite Path-Kernel Domain.*](https://philpapers.org/archive/BENTQB.pdf) Preprint, 2026.  
 
