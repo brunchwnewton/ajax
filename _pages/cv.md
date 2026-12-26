@@ -6,6 +6,7 @@ permalink: /cv/
 redirect_from:
   - /resume
 ---
+<!-- R1508 (Opus 5.6, Dec 25 2026), at the author's direction (his message of Dec 25, 2026, on the model's proposal of two titles: "Right, all good calls, thanks!"): the new title of the paper on quantum measurement. Was: Record Partitions and Quantum Representation on Finite Path Domains. -->
 <!-- R1507 (Opus 5.6, Dec 25 2026), at the author's direction (his message of Dec 25, 2026, sent by 11:17 PM ET: "Ok please check out the site now. How does it look for all the papers with their new names and all?"): three preprints have their present titles, and their links open the PDFs on aethus.org until the PhilPapers records have the titles too. Was: Counterfactual Evaluation by Perturbation of Information States; Quantum Mechanics from Records; Determinacy as a Two-Place Relation. -->
 <!-- R1506 (Opus 5.6, Dec 25 2026), at the author's direction (his message of Dec 25, 2026: "Right, please even fix this now"): the paper on exclusion has its new title, and its link opens the PDF on aethus.org until the PhilPapers record has the new title too. Was: Exclusivity as Achievement: Relocating Mutual Exclusion to the Interior, and the Composition Regime That Falls Out. -->
 <!-- R1503 (Opus 5.6, Dec 25 2026), at the author's direction (his messages of Dec 25, 2026: "edit whatever else on the site you feel needs it right now" and "how do we professional-ize the website substantially"): the page has the look of the main site. Six preprints have the titles they are listed under on aethus.org now. The contact line has the address of his papers. Everything else is as it was. -->
@@ -113,7 +114,7 @@ Benander, Ajax. [*Counterfactual Evaluation by Reopening Information States.*](h
 
 Benander, Ajax. [*Why Alternatives Exclude Each Other.*](https://aethus.org/aethic-code/development/papers/union_principle.pdf) Preprint, 2026.  
 
-Benander, Ajax. [*Record Partitions and Quantum Representation on Finite Path Domains.*](https://aethus.org/aethic-code/development/papers/quant.pdf) Preprint, 2026.  
+Benander, Ajax. [*Quantum Measurement from Records.*](https://aethus.org/aethic-code/development/papers/quant.pdf) Preprint, 2026.  
 
 Benander, Ajax. [*Determinacy Relative to Information States.*](https://aethus.org/aethic-code/development/papers/realist.pdf) Preprint, 2026.  
 
